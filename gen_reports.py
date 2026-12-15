@@ -154,18 +154,29 @@ def render(rec):
     d = datetime.date.fromisoformat(rec["business_date"])
     dow = DOW[d.weekday()]
     fdate = f"{MONFULL[d.month]} {d.day}, {d.year}"
-    prop = rec["property"].split(" - ", 1)[-1] if " - " in rec["property"] else rec["property"]
+    prop = rec.get("property_name", rec["property"].split(" - ", 1)[-1] if " - " in rec["property"] else rec["property"])
 
-    sc = rec["scoring"]
-    comp = sc["compliant"]
-    denom = sc["denominator"]
-    pct = sc["percent"]
-    viol = sc["non_compliant"]
+    if "scoring" in rec:
+        sc = rec["scoring"]
+        comp = sc["compliant"]
+        denom = sc["denominator"]
+        pct = sc["percent"]
+        viol = sc["non_compliant"]
+    else:
+        comp = rec["score_compliant"]
+        denom = rec["denominator"]
+        pct = rec["score_pct"]
+        viol = denom - comp
     col = bar_color(pct)
 
+    rows_raw = rec.get("rows", rec.get("items", {}))
+    if isinstance(rows_raw, list):
+        rows = {str(r["row"]): r for r in rows_raw}
+    else:
+        rows = rows_raw
     items_parts = []
     for n in range(1, 17):
-        row = rec["rows"].get(str(n), {})
+        row = rows.get(str(n), {})
         st = row.get("status", "N/A")
         nt = row.get("note", "")
         items_parts.append(item_html(n, st, nt))
@@ -173,7 +184,7 @@ def render(rec):
 
     viol_items = []
     for n in range(1, 17):
-        row = rec["rows"].get(str(n), {})
+        row = rows.get(str(n), {})
         if row.get("status") in ("NON-COMPLIANT", "MISSING"):
             viol_items.append(n)
 
@@ -185,13 +196,8 @@ def render(rec):
         summary = f"{viol} violation(s): {vnames}."
         note_cls = "note"
 
-    fn = rec.get("source_pack", "")
+    fn = rec.get("source_pack", rec.get("pack_file", ""))
     npages = rec.get("pack_pages", "")
-
-    gm_block = ""
-    if viol >= 3:
-        gm_block = ('<div class="gm-notice">GM NOTIFICATION REQUIRED: 3 or more violations on this date. '
-                     'Notify the GM in writing and submit a corrective action plan to HHMI within 48 hours.</div>')
 
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -222,7 +228,6 @@ def render(rec):
 </div>
 
 <div class="{note_cls}">{summary}</div>
-{gm_block}
 
 <div class="items">
 {items_html}
@@ -245,6 +250,8 @@ if __name__ == "__main__":
         outpath = os.path.join(OUT_DIR, outname)
         with open(outpath, "w", encoding="utf-8") as f:
             f.write(html)
-        sc = rec['scoring']
-        print(f"  {outname}  ({sc['compliant']}/{sc['denominator']})")
+        sc = rec.get('scoring', {})
+        c = sc.get('compliant', rec.get('score_compliant', '?'))
+        dn = sc.get('denominator', rec.get('denominator', '?'))
+        print(f"  {outname}  ({c}/{dn})")
     print(f"\n{len(recs)} reports -> {OUT_DIR}")

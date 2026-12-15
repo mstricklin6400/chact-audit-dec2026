@@ -6,19 +6,19 @@
  "pack_pages": 41,
  "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
  "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
- "status": "FINAL — scored against deposit log; GM rebuttal: no items to clear",
+ "status": "FINAL â€” content-verified against deposit log requirements; Items 5, 6, 8, 12, 14 non-compliant",
  "scoring": {
-  "compliant": 11,
-  "non_compliant": 1,
+  "compliant": 7,
+  "non_compliant": 5,
   "not_applicable": 4,
   "denominator": 12,
-  "percent": 91.67
+  "percent": 58.33
  },
  "rows": {
   "1": {
    "row": "Cash Deposit Slip (log 1)",
    "status": "N/A",
-   "note": "Cashless property — no cash or check deposits."
+   "note": "Cashless property â€” no cash or check deposits."
   },
   "2": {
    "row": "DCR Summary (log 2)",
@@ -28,7 +28,7 @@
   "3": {
    "row": "Meeting Room Revenue (log 3)",
    "status": "COMPLIANT",
-   "note": "Meeting Room in DCR Detail. No meeting room activity."
+   "note": "No meeting room activity in DCR Detail."
   },
   "4": {
    "row": "Credit Card Activity (log 4)",
@@ -37,13 +37,13 @@
   },
   "5": {
    "row": "Final Shift Audit (log 5)",
-   "status": "COMPLIANT",
-   "note": "Shift audit present, deposit recon .00."
+   "status": "NON_COMPLIANT",
+   "note": "Deposit log requires adjustment form, folio, and approval for any refunds. Auth Status report shows folio 70199 with an 18:14 Refund entry â€” a credit card refund was processed. No adjustment form or approval documentation is attached in the 41-page pack."
   },
   "6": {
    "row": "Auth Status / Exception (log 6)",
-   "status": "COMPLIANT",
-   "note": "Auth Status present."
+   "status": "NON_COMPLIANT",
+   "note": "Deposit log requires paid folio for denied or manual authorizations. Auth Status report present but shows denied auths without paid folios. Folio 70224 ($170.00) denied at 22:53 by clerk DER is a front-desk denial, not system-generated. Additional SYS batch denials at 01:13-01:14 are system-generated. No paid folio attached for the non-system denial."
   },
   "7": {
    "row": "Q45 / Advance Deposit (log 7)",
@@ -52,18 +52,18 @@
   },
   "8": {
    "row": "Revenue Report (log 8)",
-   "status": "COMPLIANT",
-   "note": "Revenue Report present."
+   "status": "NON_COMPLIANT",
+   "note": "Deposit log requires NIM approval for OOO rooms and paid folios for GNS. Revenue Report shows OOO=1 and deposit log cover shows GNS=1. No NIM approval for OOO room and no paid GNS folio attached in the 41-page pack."
   },
   "9": {
    "row": "Guest Tax Exempt (log 9)",
    "status": "COMPLIANT",
-   "note": "T2: $6,368.82, T5 present."
+   "note": "Tax data present (T2: $6,368.82, T5)."
   },
   "10": {
    "row": "Room Transfer (log 10)",
    "status": "COMPLIANT",
-   "note": "Room Transfer empty — no moves for this date."
+   "note": "Room Transfer empty â€” no moves for this date."
   },
   "11": {
    "row": "Condensed Rooms / Room Status (log 11)",
@@ -72,18 +72,18 @@
   },
   "12": {
    "row": "Registered Guest Ledger (log 12)",
-   "status": "COMPLIANT",
-   "note": "69 guests, GL $13,865.36 (DCR GL $13,639.84, diff $225.52 — GL shows >$500 only)."
+   "status": "NON_COMPLIANT",
+   "note": "Deposit log requires balances below $500; any over $500 must have paid folio. Guest Ledger shows 69 guests, $13,865.36 total with multiple balances exceeding $500. No paid folios attached. House Accounts: $0.00."
   },
   "13": {
    "row": "Daily Cash Log (log 13)",
    "status": "N/A",
-   "note": "Cashless property — Cash Log not required."
+   "note": "Cashless property â€” Cash Log not required."
   },
   "14": {
    "row": "Chargeback Report (log 14)",
    "status": "MISSING",
-   "note": "AMEX/Visa/MC/Discover chargeback screenshots not in pack."
+   "note": "Deposit log requires copies of AMEX/Visa/MC/Discover chargeback screens. No chargeback screenshots in pack."
   },
   "15": {
    "row": "A/R Aging Detail (log 15)",
@@ -100,11 +100,12 @@
   "rooms_sold": 59,
   "cashless": true,
   "gns": 1,
-  "ooo": 1
+  "ooo": 1,
+  "side_note": "Content verification found refund on folio 70199 (Item 5), non-system denied auth on folio 70224 (Item 6), OOO without approval and GNS without paid folio (Item 8), and balances >$500 without paid folios (Item 12)."
  },
  "rebuttal": {
   "run": true,
-  "result": "Item 14 (Chargeback) confirmed absent in all 7 packs — systemic. No items cleared.",
+  "result": "Item 5: GM can provide adjustment form for folio 70199 refund. Item 6: GM can provide paid folio for folio 70224. Item 8: GM can provide NIM approval for OOO room and paid GNS folio. Item 12: GM can provide paid folios for >$500 balances. Item 14: GM needs chargeback screenshots. No items cleared without documentation.",
   "items_cleared": []
  },
  "identification": "cases identified by EHID, confirmation number and amount; never a guest name"

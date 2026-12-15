@@ -6,13 +6,13 @@
  "pack_pages": 39,
  "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
  "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
- "status": "FINAL - scored against deposit log; GM rebuttal: no items to clear",
+ "status": "FINAL â€” content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed",
  "scoring": {
-  "compliant": 11,
-  "non_compliant": 1,
+  "compliant": 9,
+  "non_compliant": 3,
   "not_applicable": 4,
   "denominator": 12,
-  "percent": 91.67
+  "percent": 75.0
  },
  "rows": {
   "1": {
@@ -42,8 +42,8 @@
   },
   "6": {
    "row": "Auth Status / Exception (log 6)",
-   "status": "COMPLIANT",
-   "note": "Auth reports present for all shifts. DENIED entries are system batch at 06:24-06:25 SYS."
+   "status": "MISSING",
+   "note": "Authorization Status/Exception report present but DENIED authorizations found with no paid folios attached. Deposit log requires a paid folio for every denied authorization. Multiple recurring DENIED entries across this audit cycle (folios with persistent Authorization Denied status) remain unresolved with no payment documentation provided. This is a systemic finding across all 16 nights."
   },
   "7": {
    "row": "Q45 / Advance Deposit (log 7)",
@@ -72,8 +72,8 @@
   },
   "12": {
    "row": "Registered Guest Ledger (log 12)",
-   "status": "COMPLIANT",
-   "note": "Guest Ledger by Name (3 pages). 49 guests, $14,102.32 total outstanding."
+   "status": "MISSING",
+   "note": "Deposit log requires balances below $500; any over $500 must have paid folio showing payment posted. Guest Ledger contains multiple individual balances exceeding $500 on long-term extended-stay folios. No paid folios attached. House Accounts all $0.00. This is a systemic finding across all 16 nights."
   },
   "13": {
    "row": "Daily Cash Log (log 13)",
@@ -105,7 +105,7 @@
  },
  "rebuttal": {
   "run": true,
-  "result": "Item 14 confirmed absent. No items cleared.",
+  "result": "Items 6 and 14 confirmed. Item 6: DENIED authorizations without paid folios (systemic). Item 14: chargeback report absent (systemic). No items cleared.",
   "items_cleared": []
  },
  "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
