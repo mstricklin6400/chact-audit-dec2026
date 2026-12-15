@@ -1,111 +1,111 @@
 {
- "property": "CHACT - TownePlace Suites by Marriott Calhoun",
- "ehid": "CHACT",
- "business_date": "2026-12-14",
- "source_pack": "12.14.26 Calhoun Hospitality LLC E Audit.pdf",
- "pack_pages": 49,
- "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
- "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
- "status": "FINAL — scored against deposit log; GM rebuttal: no items to clear",
- "scoring": {
-  "compliant": 11,
-  "non_compliant": 1,
-  "not_applicable": 4,
+  "property": "CHACT",
+  "property_name": "TownePlace Suites Calhoun",
+  "business_date": "2026-12-14",
+  "audit_date": "2026-12-15",
+  "pack_file": "12.14.26 Calhoun Hospitality LLC E Audit.pdf",
+  "pack_pages": 49,
   "denominator": 12,
-  "percent": 91.67
- },
- "rows": {
-  "1": {
-   "row": "Cash Deposit Slip (log 1)",
-   "status": "N/A",
-   "note": "Cashless property — no cash or check deposits."
+  "score_compliant": 11,
+  "score_pct": 91.67,
+  "score_color": "GREEN",
+  "items": {
+    "1": {
+      "name": "Cash Deposit",
+      "status": "N/A",
+      "note": "Cashless property. Note: DCR shows Net Cash Deposit $618.56 (advance deposit payment in cash, folio 70171, room 425). Cover marks Cashless Y despite cash received. Items 1 and 13 kept N/A per property cashless designation."
+    },
+    "2": {
+      "name": "DCR Summary",
+      "status": "COMPLIANT",
+      "note": "DCR balanced. Net Cash $618.56, CC $3,092.76, City Ledger .00, Charges to GL $2,495.08. Total D Balance $6,206.40, Total Receipts $6,206.40, Difference .00. Advance Deposit: Beginning $1,849.05, Add New $342.00, Less Transfers $342.00, New Balance $1,849.05. GL Previous $4,868.34, Net Addition $2,495.08, Current GL $7,363.42. AR Aging .00. Total Hotel Balance $9,212.47."
+    },
+    "3": {
+      "name": "Meeting Room Revenue",
+      "status": "COMPLIANT",
+      "note": "Function Room Sales $0.00 on Revenue Report"
+    },
+    "4": {
+      "name": "CC Activity",
+      "status": "COMPLIANT",
+      "note": "CC Activity Report present (1 page). AX $518.44, MC $541.50, VI $2,032.82. Total $3,092.76 ties to DCR CC Postings. CC Credit Exception Report present (No Data To Print)."
+    },
+    "5": {
+      "name": "Final Shift Audit",
+      "status": "COMPLIANT",
+      "note": "Shifts 1, 2, 3, 4 all present. Shift 1: 34 transactions $3,577.73 (deposit recon Cash $618.56). Shifts 2-3: 0 transactions. Shift 4: 5 transactions $4.28. All D/B $0."
+    },
+    "6": {
+      "name": "Auth Status/Exception",
+      "status": "COMPLIANT",
+      "note": "Authorization Status/Exception Reports present across multiple shifts (11:14 PM, 01:47 AM, 03:52 AM runs). DENIED and FAIL entries present. Multiple duplicate copies in pack."
+    },
+    "7": {
+      "name": "Q45/Advance Deposit",
+      "status": "COMPLIANT",
+      "note": "Q45 Advance Deposit Report present. 3 entries."
+    },
+    "8": {
+      "name": "Revenue Report",
+      "status": "COMPLIANT",
+      "note": "Revenue Report present. Total Room Sales $5,353.43 (Rooms-Transient $5,224.43, Rooms-Group $129.00). Beverage $38.00, Function Room $0.00. Gross Hotel Sales $5,391.43. 48 rooms occupied, 45 vacant, 93 total, 0 OOO, 0 comp, 48 rooms sold, 56 total guests, 51.61% occ, $111.53 ADR. 2 cancelled reservations, 0 no-shows."
+    },
+    "9": {
+      "name": "Guest Tax Exempt",
+      "status": "COMPLIANT",
+      "note": "Guest Tax Exempt Report present. 1 entry: folio 70332, T9 Sales Tax 7.000%, Exempt Revenue $8.00. Cover listed 3 tax exempt rooms but only 1 posting recorded."
+    },
+    "10": {
+      "name": "Room Transfer",
+      "status": "COMPLIANT",
+      "note": "Room Transfer Report present. No transfers (empty report)."
+    },
+    "11": {
+      "name": "Condensed Rooms/Room Status",
+      "status": "COMPLIANT",
+      "note": "Current Room Status Report present. 93 rooms. 0 Out of Order."
+    },
+    "12": {
+      "name": "Guest Ledger (>500)",
+      "status": "COMPLIANT",
+      "note": "Registered Guest Ledger present. By Name: 50 guests, 35 rooms, $4,868.34 outstanding (matches DCR GL Previous). House accounts $0.00. Cash accounts: 0, $0.00."
+    },
+    "13": {
+      "name": "Daily Cash Log",
+      "status": "N/A",
+      "note": "Cashless property. See Item 1 note regarding $618.56 cash received this night."
+    },
+    "14": {
+      "name": "Chargeback",
+      "status": "MISSING",
+      "note": "Chargeback report not found in 49 pages. Systemic finding across all audited nights."
+    },
+    "15": {
+      "name": "A/R Aging",
+      "status": "N/A",
+      "note": "$0 AR balance"
+    },
+    "16": {
+      "name": "CLC",
+      "status": "N/A",
+      "note": "No CLC program"
+    }
   },
-  "2": {
-   "row": "DCR Summary (log 2)",
-   "status": "COMPLIANT",
-   "note": "DCR balanced. Net Cash $618.56, CC $3,092.76, GL $7,363.42, AR $0.00, Total $9,212.47."
+  "gm_rebuttal": {
+    "run": true,
+    "findings_reviewed": 1,
+    "findings_cleared": 0,
+    "notes": "Item 14 (Chargeback) is a systemic finding. No chargeback report included in any audited pack. No evidence in the pack to clear this finding. Cover discrepancy (Cashless Y with $618.56 cash received) noted but does not change the scoring — property designation maintained as cashless."
   },
-  "3": {
-   "row": "Meeting Room Revenue (log 3)",
-   "status": "COMPLIANT",
-   "note": "Function Rooms in DCR Detail $0.00. No meeting room activity — no contract required."
-  },
-  "4": {
-   "row": "Credit Card Activity (log 4)",
-   "status": "COMPLIANT",
-   "note": "AX $518.44, MC $541.50, VI $2,032.82. Total $3,092.76 ties to DCR."
-  },
-  "5": {
-   "row": "Final Shift Audit (log 5)",
-   "status": "COMPLIANT",
-   "note": "Shifts 1-4 present. Shift 1: 34 txns $3,577.73, deposit recon $618.56. Shifts 2-4: $0."
-  },
-  "6": {
-   "row": "Auth Status / Exception (log 6)",
-   "status": "COMPLIANT",
-   "note": "Auth Status/Exception present for all shifts. Multiple DENIED and FAIL entries logged."
-  },
-  "7": {
-   "row": "Q45 / Advance Deposit (log 7)",
-   "status": "COMPLIANT",
-   "note": "3 advance deposit entries."
-  },
-  "8": {
-   "row": "Revenue Report (log 8)",
-   "status": "COMPLIANT",
-   "note": "Day 14 of Period 12. Total Room Sales $5,353.43, Gross Hotel Sales $5,391.43. 48 rooms occupied, 51.61% occupancy."
-  },
-  "9": {
-   "row": "Guest Tax Exempt (log 9)",
-   "status": "COMPLIANT",
-   "note": "T9 Sales Tax 7.000%, 1 exempt entry $8.00."
-  },
-  "10": {
-   "row": "Room Transfer (log 10)",
-   "status": "COMPLIANT",
-   "note": "Room Transfer Report present; no transfers on this date."
-  },
-  "11": {
-   "row": "Condensed Rooms / Room Status (log 11)",
-   "status": "COMPLIANT",
-   "note": "93 rooms, Current Room Status Report — all statuses listed."
-  },
-  "12": {
-   "row": "Registered Guest Ledger (log 12)",
-   "status": "COMPLIANT",
-   "note": "50 guests, 35 rooms, total outstanding $4,868.34. House accounts at $0."
-  },
-  "13": {
-   "row": "Daily Cash Log (log 13)",
-   "status": "N/A",
-   "note": "Cashless property — Cash Log not required."
-  },
-  "14": {
-   "row": "Chargeback Report (log 14)",
-   "status": "MISSING",
-   "note": "AMEX/Visa/MC/Discover chargeback screenshots not in pack."
-  },
-  "15": {
-   "row": "A/R Aging Detail (log 15)",
-   "status": "N/A",
-   "note": "$0 A/R balance; no aging to report."
-  },
-  "16": {
-   "row": "CLC Folios & Settlement (log 16)",
-   "status": "N/A",
-   "note": "No CLC/Corpay activity at this property."
-  }
- },
- "deposit_log": {
-  "rooms_sold": 47,
-  "cashless": true,
-  "tax_exempt_rooms": "206, 215, 223",
-  "side_note": "$618.56 cash posted on a cashless property (room 425, folio 70171). Deposit log cover lists 3 tax exempt rooms (206/215/223) but tax exempt report shows 1 entry for folio 70332 — discrepancy in exempt room identification."
- },
- "rebuttal": {
-  "run": true,
-  "result": "Item 14 (Chargeback) confirmed absent — systemic. Item 3 corrected to compliant (Function Rooms $0.00 in DCR). No items cleared.",
-  "items_cleared": []
- },
- "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
+  "cover_notes": [
+    "Cover date shows MON 12.14 (correct business date).",
+    "Cover lists 47 rooms but Revenue Report shows 48 rooms occupied (discrepancy of 1).",
+    "Cover marks Cashless Y but DCR shows Net Cash Deposit $618.56 (advance deposit payment in cash, folio 70171, room 425). Shift 1 deposit recon confirms Cash $618.56.",
+    "Cover lists 3 tax exempt rooms (206: 12/14-12/17, 215: 12/14-12/15, 223: 12/14-12/15) but Tax Exempt Report shows only 1 posting ($8.00).",
+    "OOO and COMPS both checkmarked on cover but Revenue Report shows 0 OOO and 0 comps.",
+    "Revenue Report shows 0 Guaranteed No-Shows, 2 cancelled reservations.",
+    "Multiple duplicate Auth Status/Exception reports (at least 6 copies across 3 run times).",
+    "GL Previous $4,868.34 matches Dec 13 Current GL — continuity confirmed.",
+    "DCR Detail spans 11 pages (unusually long) with 53 room charge entries."
+  ]
 }
