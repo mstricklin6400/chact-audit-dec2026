@@ -1,0 +1,112 @@
+{
+ "property": "CHACT - TownePlace Suites by Marriott Calhoun",
+ "ehid": "CHACT",
+ "business_date": "2026-11-30",
+ "source_pack": "11.30.26 Calhoun Hospitality LLC E Audit.pdf",
+ "pack_pages": 41,
+ "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
+ "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
+ "status": "FINAL - scored against deposit log; GM rebuttal: no items to clear",
+ "scoring": {
+  "compliant": 11,
+  "non_compliant": 1,
+  "not_applicable": 4,
+  "denominator": 12,
+  "percent": 91.67
+ },
+ "rows": {
+  "1": {
+   "row": "Cash Deposit Slip (log 1)",
+   "status": "N/A",
+   "note": "Cashless property - no cash or check deposits."
+  },
+  "2": {
+   "row": "DCR Summary (log 2)",
+   "status": "COMPLIANT",
+   "note": "DCR balanced. Net Cash .00, CC $3,813.06, GL $8,655.08, AR $0.00, Total Hotel $10,504.13. 317 charges, debit/credit balanced."
+  },
+  "3": {
+   "row": "Meeting Room Revenue (log 3)",
+   "status": "COMPLIANT",
+   "note": "Function Room Sales $0.00 on Revenue Report."
+  },
+  "4": {
+   "row": "Credit Card Activity (log 4)",
+   "status": "COMPLIANT",
+   "note": "AX $1,921.36, MC $1,164.06, VI $727.64, misc $93.00. Total $3,813.06 ties to DCR CC Postings."
+  },
+  "5": {
+   "row": "Final Shift Audit (log 5)",
+   "status": "COMPLIANT",
+   "note": "3 shifts. Shift 1: 1 txn $85.50. Shift 2: 50 txns $3,731.28. Shift 3: 12 txns $6.42. All deposit recon $0, D/B $0."
+  },
+  "6": {
+   "row": "Auth Status / Exception (log 6)",
+   "status": "COMPLIANT",
+   "note": "Auth reports present for all shifts. Denied entries are system batch at 02:11-02:13 SYS. Card-read failures on guest folios are normal declines."
+  },
+  "7": {
+   "row": "Q45 / Advance Deposit (log 7)",
+   "status": "COMPLIANT",
+   "note": "Q45 Advance Deposit Report present. 2 entries."
+  },
+  "8": {
+   "row": "Revenue Report (log 8)",
+   "status": "COMPLIANT",
+   "note": "Revenue Report present. Room Sales $5,444.00, Beverage $22.00, Other Income $25.00, Gross Hotel Sales $5,491.00. 46 rooms, 93 total, 0 OOO, 49.46% occ."
+  },
+  "9": {
+   "row": "Guest Tax Exempt (log 9)",
+   "status": "COMPLIANT",
+   "note": "No Exempt Sales to Report. Cover lists 1 tax-exempt room (120) but no new exempt charges posted."
+  },
+  "10": {
+   "row": "Room Transfer (log 10)",
+   "status": "COMPLIANT",
+   "note": "Room Transfer Report present. No transfers recorded."
+  },
+  "11": {
+   "row": "Condensed Rooms / Room Status (log 11)",
+   "status": "COMPLIANT",
+   "note": "Current Room Status Report present. 93 total rooms, 0 OOO."
+  },
+  "12": {
+   "row": "Registered Guest Ledger (log 12)",
+   "status": "COMPLIANT",
+   "note": "Guest Ledger by Name (3 pages). 50 guests, 46 rooms, $8,655.08 total outstanding. Cash $0."
+  },
+  "13": {
+   "row": "Daily Cash Log (log 13)",
+   "status": "N/A",
+   "note": "Cashless property - Cash Log not required."
+  },
+  "14": {
+   "row": "Chargeback Report (log 14)",
+   "status": "MISSING",
+   "note": "Chargeback report not found in any of 41 pages."
+  },
+  "15": {
+   "row": "A/R Aging Detail (log 15)",
+   "status": "N/A",
+   "note": "$0 A/R balance; no aging to report."
+  },
+  "16": {
+   "row": "CLC Folios & Settlement (log 16)",
+   "status": "N/A",
+   "note": "No CLC/Corpay activity at this property."
+  }
+ },
+ "deposit_log": {
+  "rooms_sold": 46,
+  "cashless": true,
+  "tax_exempt_rooms": "120",
+  "ooo": 0,
+  "side_note": "3-shift night. Auth reports show card-read failures on guest folios - normal declines."
+ },
+ "rebuttal": {
+  "run": true,
+  "result": "Item 14 confirmed absent. No items cleared.",
+  "items_cleared": []
+ },
+ "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
+}

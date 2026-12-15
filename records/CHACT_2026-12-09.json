@@ -1,0 +1,111 @@
+{
+ "property": "CHACT - TownePlace Suites by Marriott Calhoun",
+ "ehid": "CHACT",
+ "business_date": "2026-12-09",
+ "source_pack": "12-09-2026__CHACT__299654__12.09.26 Calhoun Hospitality LLC E Audit.pdf",
+ "pack_pages": 38,
+ "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
+ "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
+ "status": "FINAL — scored against deposit log; GM rebuttal: no items to clear",
+ "scoring": {
+  "compliant": 11,
+  "non_compliant": 1,
+  "not_applicable": 4,
+  "denominator": 12,
+  "percent": 91.67
+ },
+ "rows": {
+  "1": {
+   "row": "Cash Deposit Slip (log 1)",
+   "status": "N/A",
+   "note": "Cashless property — no cash or check deposits."
+  },
+  "2": {
+   "row": "DCR Summary (log 2)",
+   "status": "COMPLIANT",
+   "note": "DCR balanced .00. CC $4,010.95, GL $17,996.92, Total Hotel Balance $19,845.97."
+  },
+  "3": {
+   "row": "Meeting Room Revenue (log 3)",
+   "status": "COMPLIANT",
+   "note": "Meeting Room in DCR Detail. No meeting room activity."
+  },
+  "4": {
+   "row": "Credit Card Activity (log 4)",
+   "status": "COMPLIANT",
+   "note": "AX $727.87, DS $154.55, MC $1,573.68, VI $1,554.85. Total $4,010.95 ties to DCR."
+  },
+  "5": {
+   "row": "Final Shift Audit (log 5)",
+   "status": "COMPLIANT",
+   "note": "Shift 1 audit present."
+  },
+  "6": {
+   "row": "Auth Status / Exception (log 6)",
+   "status": "COMPLIANT",
+   "note": "Auth Status present (multiple copies)."
+  },
+  "7": {
+   "row": "Q45 / Advance Deposit (log 7)",
+   "status": "COMPLIANT",
+   "note": "2 advance deposit entries."
+  },
+  "8": {
+   "row": "Revenue Report (log 8)",
+   "status": "COMPLIANT",
+   "note": "63 rooms, 67.74% occ, $4,829.15."
+  },
+  "9": {
+   "row": "Guest Tax Exempt (log 9)",
+   "status": "COMPLIANT",
+   "note": "T1, T2, T5 present."
+  },
+  "10": {
+   "row": "Room Transfer (log 10)",
+   "status": "COMPLIANT",
+   "note": "Room Transfer empty — no moves for this date."
+  },
+  "11": {
+   "row": "Condensed Rooms / Room Status (log 11)",
+   "status": "COMPLIANT",
+   "note": "93 rooms, Room Status present."
+  },
+  "12": {
+   "row": "Registered Guest Ledger (log 12)",
+   "status": "COMPLIANT",
+   "note": "75 guests, GL $17,759.74 (DCR GL $17,996.92, diff $237.18 — GL shows >$500 only)."
+  },
+  "13": {
+   "row": "Daily Cash Log (log 13)",
+   "status": "N/A",
+   "note": "Cashless property — Cash Log not required."
+  },
+  "14": {
+   "row": "Chargeback Report (log 14)",
+   "status": "MISSING",
+   "note": "AMEX/Visa/MC/Discover chargeback screenshots not in pack."
+  },
+  "15": {
+   "row": "A/R Aging Detail (log 15)",
+   "status": "N/A",
+   "note": "$0 A/R balance; no aging to report."
+  },
+  "16": {
+   "row": "CLC Folios & Settlement (log 16)",
+   "status": "N/A",
+   "note": "No CLC/Corpay activity at this property."
+  }
+ },
+ "deposit_log": {
+  "rooms_sold": 63,
+  "cashless": true,
+  "gns": 0,
+  "explore_rate": 2
+ },
+ "rebuttal": {
+  "run": true,
+  "result": "Item 14 (Chargeback) confirmed absent in all 7 packs — systemic. No items cleared.",
+  "items_cleared": []
+ },
+ "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
+}

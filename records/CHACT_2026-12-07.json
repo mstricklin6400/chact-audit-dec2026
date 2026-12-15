@@ -1,0 +1,112 @@
+{
+ "property": "CHACT - TownePlace Suites by Marriott Calhoun",
+ "ehid": "CHACT",
+ "business_date": "2026-12-07",
+ "source_pack": "12.07.26 Calhoun Hospitality LLC E Audit.pdf.pdf",
+ "pack_pages": 46,
+ "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
+ "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
+ "status": "FINAL — scored against deposit log; GM rebuttal: no items to clear",
+ "scoring": {
+  "compliant": 11,
+  "non_compliant": 1,
+  "not_applicable": 4,
+  "denominator": 12,
+  "percent": 91.67
+ },
+ "rows": {
+  "1": {
+   "row": "Cash Deposit Slip (log 1)",
+   "status": "N/A",
+   "note": "Cashless property — no cash or check deposits."
+  },
+  "2": {
+   "row": "DCR Summary (log 2)",
+   "status": "COMPLIANT",
+   "note": "DCR balanced. Net Cash .00, CC $4,999.87, GL $8,033.13, AR $0.00, Total Hotel $9,882.18. 278 charges, $11,674.77 debit/credit balanced."
+  },
+  "3": {
+   "row": "Meeting Room Revenue (log 3)",
+   "status": "COMPLIANT",
+   "note": "Function Room Sales $0.00 on Revenue Report. No meeting room revenue to reconcile."
+  },
+  "4": {
+   "row": "Credit Card Activity (log 4)",
+   "status": "COMPLIANT",
+   "note": "AX $3,702.55 (8 txns), MC $433.23 (4 txns), VI $864.09 (8 txns). Total $4,999.87 ties to DCR CC Postings. All cards swiped."
+  },
+  "5": {
+   "row": "Final Shift Audit (log 5)",
+   "status": "COMPLIANT",
+   "note": "Shift 1: 33 txns $4,779.00. Deposit Reconciliation: Cash .00, Checks .00, Total Deposit Required $0.00. D/B Grand Totals .00. No fraudulent refunds."
+  },
+  "6": {
+   "row": "Auth Status / Exception (log 6)",
+   "status": "COMPLIANT",
+   "note": "Authorization Status/Exception Report present. Several Auth Denied entries are system-generated batch checks at 00:58-00:59 SYS — standard FOSSE behavior. Credit Card Credit Exception: No Data To Print."
+  },
+  "7": {
+   "row": "Q45 / Advance Deposit (log 7)",
+   "status": "COMPLIANT",
+   "note": "Q45 Advance Deposit Report present. 2 entries (conf 91155512, 91724795)."
+  },
+  "8": {
+   "row": "Revenue Report (log 8)",
+   "status": "COMPLIANT",
+   "note": "Revenue Report present. Room Sales $5,357.91, F&B $19.50, Other Income $200.00, Gross Hotel Sales $5,577.41. 49 rooms occupied, 93 total, 3 OOO, 52.69% occ."
+  },
+  "9": {
+   "row": "Guest Tax Exempt (log 9)",
+   "status": "COMPLIANT",
+   "note": "Guest Tax Exempt report present — 'No Exempt Sales to Report.' Cover lists 2 tax-exempt rooms (208, 320) but no new exempt charges posted this night."
+  },
+  "10": {
+   "row": "Room Transfer (log 10)",
+   "status": "COMPLIANT",
+   "note": "Room Transfer Report present. 3 transfers on 07Dec26 by DER — reasons: KING ROOM, UPGRADE, HIGH FLOOR."
+  },
+  "11": {
+   "row": "Condensed Rooms / Room Status (log 11)",
+   "status": "COMPLIANT",
+   "note": "Current Room Status Report present (4 pages). 93 total rooms, 50 dirty, 41 clean, 0 discrepant, 2 OOO (207, 209). Detailed room status also present (4 pages)."
+  },
+  "12": {
+   "row": "Registered Guest Ledger (log 12)",
+   "status": "COMPLIANT",
+   "note": "Guest Ledger present in multiple formats: by Name (46 guests, 37 rooms, $6,733.16), by Outstanding (54 guests, 49 rooms, $4,880.72). Cash Accounts: $0.00. House Accounts: $0.00."
+  },
+  "13": {
+   "row": "Daily Cash Log (log 13)",
+   "status": "N/A",
+   "note": "Cashless property — Cash Log not required."
+  },
+  "14": {
+   "row": "Chargeback Report (log 14)",
+   "status": "MISSING",
+   "note": "Chargeback report not found in any of 46 pages."
+  },
+  "15": {
+   "row": "A/R Aging Detail (log 15)",
+   "status": "N/A",
+   "note": "$0 A/R balance; no aging to report."
+  },
+  "16": {
+   "row": "CLC Folios & Settlement (log 16)",
+   "status": "N/A",
+   "note": "No CLC/Corpay activity at this property."
+  }
+ },
+ "deposit_log": {
+  "rooms_sold": 49,
+  "cashless": true,
+  "tax_exempt_rooms": "208, 320",
+  "ooo": 3,
+  "side_note": "Pack includes both condensed and detailed room status reports. Guest Ledger by Outstanding total ($4,880.72) differs from GL by Name total ($6,733.16) — different report filters."
+ },
+ "rebuttal": {
+  "run": true,
+  "result": "Item 14 confirmed absent. No items cleared.",
+  "items_cleared": []
+ },
+ "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
+}
