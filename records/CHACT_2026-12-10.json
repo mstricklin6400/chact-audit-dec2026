@@ -42,7 +42,7 @@
   },
   "6": {
    "row": "Auth Status / Exception (log 6)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires paid folio for denied or manual authorizations. Auth Status report present but shows denied authorizations without paid folios attached. Non-system denied auths identified in this audit cycle with no payment documentation provided."
   },
   "7": {
@@ -72,7 +72,7 @@
   },
   "12": {
    "row": "Registered Guest Ledger (log 12)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires balances below $500; any over $500 must have paid folio. Guest Ledger shows 43 guests, $9,468.05 total with multiple balances exceeding $500. No paid folios attached. House Accounts: $0.00."
   },
   "13": {

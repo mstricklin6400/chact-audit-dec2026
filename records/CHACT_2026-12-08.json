@@ -37,12 +37,12 @@
   },
   "5": {
    "row": "Final Shift Audit (log 5)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires adjustment form, folio, and approval for any refunds. Auth Status report shows folio 70199 with an 18:14 Refund entry â€” a credit card refund was processed. No adjustment form or approval documentation is attached in the 41-page pack."
   },
   "6": {
    "row": "Auth Status / Exception (log 6)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires paid folio for denied or manual authorizations. Auth Status report present but shows denied auths without paid folios. Folio 70224 ($170.00) denied at 22:53 by clerk DER is a front-desk denial, not system-generated. Additional SYS batch denials at 01:13-01:14 are system-generated. No paid folio attached for the non-system denial."
   },
   "7": {
@@ -52,7 +52,7 @@
   },
   "8": {
    "row": "Revenue Report (log 8)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires NIM approval for OOO rooms and paid folios for GNS. Revenue Report shows OOO=1 and deposit log cover shows GNS=1. No NIM approval for OOO room and no paid GNS folio attached in the 41-page pack."
   },
   "9": {
@@ -72,7 +72,7 @@
   },
   "12": {
    "row": "Registered Guest Ledger (log 12)",
-   "status": "NON_COMPLIANT",
+   "status": "NON-COMPLIANT",
    "note": "Deposit log requires balances below $500; any over $500 must have paid folio. Guest Ledger shows 69 guests, $13,865.36 total with multiple balances exceeding $500. No paid folios attached. House Accounts: $0.00."
   },
   "13": {
