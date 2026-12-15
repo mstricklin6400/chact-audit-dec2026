@@ -9,7 +9,7 @@
   "run": true,
   "findings_reviewed": 2,
   "findings_cleared": 0,
-  "notes": "Item 6: DENIED authorizations found with no paid folios attached â€” systemic finding across all 16 nights. Item 14: chargeback report absent â€” systemic. No evidence in any pack to clear either finding."
+  "notes": "Item 6: DENIED authorizations found with no paid folios attached — systemic finding across all 16 nights. Item 14: chargeback report absent — systemic. No evidence in any pack to clear either finding."
  },
  "cover_notes": [
   "Cover date shows MON 12.14 (correct business date).",
@@ -19,7 +19,7 @@
   "OOO and COMPS both checkmarked on cover but Revenue Report shows 0 OOO and 0 comps.",
   "Revenue Report shows 0 Guaranteed No-Shows, 2 cancelled reservations.",
   "Multiple duplicate Auth Status/Exception reports (at least 6 copies across 3 run times).",
-  "GL Previous $4,868.34 matches Dec 13 Current GL â€” continuity confirmed.",
+  "GL Previous $4,868.34 matches Dec 13 Current GL — continuity confirmed.",
   "DCR Detail spans 11 pages (unusually long) with 53 room charge entries."
  ],
  "rows": {
@@ -116,5 +116,5 @@
  "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
  "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
  "identification": "cases identified by EHID, confirmation number and amount; never a guest name",
- "status": "FINAL â€” content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed"
+ "status": "FINAL — content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed"
 }

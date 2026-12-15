@@ -6,7 +6,7 @@
  "pack_pages": 60,
  "form": "Marriott FOSSE 16-Item Daily ePack Deposit Log (Updated 02.02.2026)",
  "model": "HHMI 16-item violation model; Items 1, 13, 15, 16 = N/A (cashless, cashless, $0 AR, no CLC)",
- "status": "FINAL â€” content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed",
+ "status": "FINAL — content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed",
  "scoring": {
   "compliant": 9,
   "non_compliant": 3,

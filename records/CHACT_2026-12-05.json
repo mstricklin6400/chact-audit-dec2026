@@ -6,7 +6,7 @@
  "pack_pages": 70,
  "form": "MARRIOTT FOSSE DEPOSIT LOG",
  "model": "16-item",
- "status": "FINAL â€” content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed",
+ "status": "FINAL — content-verified scoring; GM rebuttal: Item 6, Item 14 confirmed",
  "scoring": {
   "compliant": 9,
   "non_compliant": 3,
@@ -113,7 +113,7 @@
   "result": "Item 14 (Chargeback) is a systemic finding. No chargeback report has been included in any CHACT pack audited this cycle. No evidence in the pack to rebut this finding. Finding stands.",
   "findings_reviewed": 2,
   "findings_cleared": 0,
-  "notes": "Item 6: DENIED authorizations found with no paid folios attached â€” systemic finding across all 16 nights. Item 14: chargeback report absent â€” systemic. No evidence in any pack to clear either finding."
+  "notes": "Item 6: DENIED authorizations found with no paid folios attached — systemic finding across all 16 nights. Item 14: chargeback report absent — systemic. No evidence in any pack to clear either finding."
  },
  "side_note": "Cover date shows SAT 12/6 (run date) instead of business date 12/5 (Friday). Cover listed 7 tax exempt rooms but Guest Tax Exempt report shows no exempt sales. Cover shows 0 OOO but Room Status confirms 1 OOO (room 207). Cover shows 0 comps but Revenue Report shows 1. Rooms sold left blank on cover. GL addition of $4,647.57 this night. 4 advance deposits on file. Guaranteed No-Shows: 0 reservations. Pack contains many duplicate report pages (Shift 3 and Auth Status reports appear twice each). MBV Redemptions on multiple checkout folios ($35 each).",
  "identification": "cases identified by EHID, confirmation number and amount; never a guest name"
